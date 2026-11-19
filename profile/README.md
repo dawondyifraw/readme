@@ -2,7 +2,7 @@
 
 # Daniel Wondyifraw
 
-I am a data engineer from Ethiopia. I have built data and software systems for more than ten years, first in Ethiopia and later in the Netherlands.
+I am a data engineer. I have built data and software systems for more than ten years.
 
 I run DataTwinLabs, my own company for data and AI work. At the moment I work as a data engineer for an agricultural intelligence company. I build data pipelines with Python, BigQuery and dbt, and data marts for Power BI. I also work on a tool that answers questions in plain language, from the data.
 
